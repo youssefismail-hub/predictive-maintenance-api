@@ -47,6 +47,11 @@ def create_features(data: MachineData):
         torque_temp, rpm_squared, efficiency
     ]])
 
+@app.get("/")
+def root():
+    return {"message": "API is running ✅"}
+
+
 @app.post("/predict")
 def predict(data: MachineData):
 
